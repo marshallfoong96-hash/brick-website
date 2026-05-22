@@ -580,8 +580,9 @@ a:hover {
 .hero__slide {
   position: absolute;
   inset: 0;
+  background-color: var(--bg-elev);
   background-size: cover;
-  background-position: center 40%;
+  background-position: center center;
   background-repeat: no-repeat;
   opacity: 0;
   z-index: 0;
@@ -1217,6 +1218,26 @@ a:hover {
   .split {
     grid-template-columns: 1fr;
   }
+
+  .split--contact {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .split--contact .form {
+    order: -1;
+  }
+}
+
+.section--contact .form {
+  position: relative;
+  z-index: 1;
+}
+
+.section--contact .form .btn[type="submit"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .media-frame {
@@ -1419,6 +1440,15 @@ a.list-row--link h2 {
   background: var(--bg-elev);
   color: var(--text);
   font: inherit;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.form select {
+  -webkit-appearance: menulist;
+  appearance: menulist;
+  min-height: 2.75rem;
+  cursor: pointer;
 }
 
 .form label > div[data-lang] {
@@ -2174,6 +2204,15 @@ html[dir="rtl"] .topbar__inner {
   border-radius: var(--radius);
   overflow: hidden;
   border: 1px solid var(--border);
+}
+
+.gallery-carousel__slide img[data-src] {
+  visibility: hidden;
+}
+
+.gallery-carousel__slide.is-active img,
+.gallery-carousel__slide img[data-loaded="1"] {
+  visibility: visible;
 }
 
 .gallery-carousel__slide {

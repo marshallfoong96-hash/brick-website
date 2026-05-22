@@ -1,7 +1,20 @@
 (function () {
+  function loadSlideImage(slide) {
+    var img = slide.querySelector("img");
+    if (!img) return;
+    var src = img.getAttribute("data-src") || img.getAttribute("src");
+    if (!src || img.getAttribute("data-loaded") === "1") return;
+    img.src = src;
+    img.setAttribute("data-loaded", "1");
+    img.removeAttribute("data-src");
+  }
+
   function initGalleryCarousel(root) {
     var slides = root.querySelectorAll(".gallery-carousel__slide");
-    if (slides.length < 2) return;
+    if (slides.length < 2) {
+      if (slides[0]) loadSlideImage(slides[0]);
+      return;
+    }
 
     var dots = root.querySelectorAll(".gallery-carousel__dot");
     var prevBtn = root.querySelector(".gallery-carousel__btn--prev");
@@ -10,16 +23,25 @@
     var intervalMs = parseInt(root.getAttribute("data-interval") || "5000", 10);
     var timer;
 
-    slides.forEach(function (slide) {
+    slides.forEach(function (slide, n) {
       var img = slide.querySelector("img");
-      if (img) {
+      if (!img) return;
+      var src = img.getAttribute("src");
+      if (!src) return;
+      if (n === 0) {
         img.loading = "eager";
-        if (img.src) {
-          var preload = new Image();
-          preload.src = img.src;
-        }
+        img.setAttribute("data-loaded", "1");
+      } else {
+        img.removeAttribute("src");
+        img.setAttribute("data-src", src);
+        img.loading = "lazy";
       }
     });
+
+    function preloadAround(i) {
+      loadSlideImage(slides[i]);
+      loadSlideImage(slides[(i + 1) % slides.length]);
+    }
 
     function show(i) {
       index = (i + slides.length) % slides.length;
@@ -30,6 +52,7 @@
         dot.classList.toggle("is-active", n === index);
         dot.setAttribute("aria-selected", n === index ? "true" : "false");
       });
+      preloadAround(index);
     }
 
     function next() {

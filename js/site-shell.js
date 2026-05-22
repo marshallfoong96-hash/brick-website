@@ -82,7 +82,7 @@
       'services/mold.html" class="nav__svc-card">' +
       '<span class="nav__svc-card__media"><img src="' +
       base +
-      'images/moldshop1.png" alt="" width="280" height="160" loading="lazy" decoding="async" /></span>' +
+      'images/moldshop1.jpg" alt="" width="280" height="160" loading="lazy" decoding="async" /></span>' +
       '<span class="nav__svc-card__body"><span class="nav__svc-card__title" data-i18n="navMold"></span>' +
       '<span class="nav__svc-card__note" data-i18n="navMoldPreview"></span></span></a></li>' +
       '<li class="nav__sub-preview">' +
@@ -93,7 +93,7 @@
       'services/injection.html" class="nav__svc-card">' +
       '<span class="nav__svc-card__media"><img src="' +
       base +
-      'images/injection-floor.png" alt="" width="280" height="160" loading="lazy" decoding="async" /></span>' +
+      'images/injection-floor.jpg" alt="" width="280" height="160" loading="lazy" decoding="async" /></span>' +
       '<span class="nav__svc-card__body"><span class="nav__svc-card__title" data-i18n="navInjection"></span>' +
       '<span class="nav__svc-card__note nav__svc-card__note--stat" data-i18n="navInjectionPreview"></span></span></a></li>' +
       '<li class="nav__sub-preview">' +
@@ -104,7 +104,7 @@
       'services/surface-treatment.html" class="nav__svc-card">' +
       '<span class="nav__svc-card__media"><img src="' +
       base +
-      'images/surface-finishing.png" alt="" width="280" height="160" loading="lazy" decoding="async" /></span>' +
+      'images/surface-finishing.jpg" alt="" width="280" height="160" loading="lazy" decoding="async" /></span>' +
       '<span class="nav__svc-card__body"><span class="nav__svc-card__title" data-i18n="navSurface"></span>' +
       '<span class="nav__svc-card__note" data-i18n="navSurfacePreview"></span></span></a></li>' +
       "</ul>" +

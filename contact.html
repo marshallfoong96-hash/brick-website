@@ -3,14 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>Contact — BRICK</title>
     <meta name="description" content="Contact BRICK for mold design, tooling, and injection programs." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BRICK Co., Ltd." />
+    <meta property="og:title" content="Contact — BRICK" />
+    <meta property="og:description" content="Contact BRICK for mold design, tooling, and injection programs." />
+    <meta property="og:url" content="https://bricktpu.com.vn/contact.html" />
+    <meta property="og:image" content="https://bricktpu.com.vn/images/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="BRICK Co., Ltd." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contact — BRICK" />
+    <meta name="twitter:description" content="Contact BRICK for mold design, tooling, and injection programs." />
+    <meta name="twitter:image" content="https://bricktpu.com.vn/images/og-image.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700&display=swap"
-      rel="stylesheet"
-    />
+    <script src="js/load-fonts.js" defer></script>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
@@ -22,9 +35,9 @@
           <p class="lede" data-i18n="contactLede"></p>
         </div>
       </header>
-      <section class="section">
-        <div class="container split">
-          <div>
+      <section class="section section--contact">
+        <div class="container split split--contact">
+          <div class="contact-info">
             <div class="prose">
               <p><strong data-i18n="brand"></strong></p>
               <p data-i18n-html="contactAddrHtml"></p>
@@ -52,31 +65,36 @@
             <input type="hidden" name="_template" value="table" />
             <input type="hidden" name="_subject" id="contact-subject" value="BRICK Contact" />
             <input type="hidden" name="_replyto" id="contact-replyto" value="" />
-            <input type="hidden" name="_next" id="contact-next" value="thank-you.html" />
+            <input type="hidden" name="_next" id="contact-next" value="https://bricktpu.com.vn/thank-you.html" />
             <label class="form-honey" aria-hidden="true">
               <input type="text" name="_honey" tabindex="-1" autocomplete="off" />
             </label>
             <label>
               <span data-i18n="formName"></span>
-              <input type="text" name="name" autocomplete="name" required />
+              <input type="text" name="name" autocomplete="name" required enterkeyhint="next" />
             </label>
             <label>
               <span data-i18n="formCompany"></span>
-              <input type="text" name="company" autocomplete="organization" />
+              <input type="text" name="company" autocomplete="organization" enterkeyhint="next" />
             </label>
             <label>
               <span data-i18n="formEmail"></span>
-              <input type="email" name="email" autocomplete="email" required />
+              <input type="email" name="email" autocomplete="email" inputmode="email" required enterkeyhint="next" />
             </label>
             <label>
               <span data-i18n="formInterest"></span>
-              <select name="topic" id="contact-topic"></select>
+              <select name="topic" id="contact-topic" required>
+                <option value="mold">Mold design &amp; tooling</option>
+                <option value="injection">Injection production</option>
+                <option value="surface">Surface treatment</option>
+                <option value="other">Other</option>
+              </select>
             </label>
             <label>
               <span data-i18n="formMessage"></span>
               <textarea name="message" rows="5" required></textarea>
             </label>
-            <button class="btn btn--primary" type="submit" id="contact-submit" data-i18n="formSubmit"></button>
+            <button class="btn btn--primary" type="submit" id="contact-submit" data-i18n="formSubmit">Send message</button>
             <p class="form-status" id="contact-form-status" role="status" hidden></p>
           </form>
         </div>
@@ -99,17 +117,19 @@
       </section>
     </main>
     <div id="site-footer"></div>
-    <script src="js/i18n.js"></script>
-    <script src="js/page-i18n.js"></script>
-    <script src="js/i18n-bullets.js"></script>
-    <script src="js/i18n-ja-ko.js"></script>
-    <script src="js/site-shell.js"></script>
-    <script src="js/contact-form-i18n.js"></script>
-    <script src="js/contact-form.js?v=4"></script>
-    <script src="js/main.js"></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/page-i18n.js" defer></script>
+    <script src="js/i18n-bullets.js" defer></script>
+    <script src="js/i18n-ja-ko.js" defer></script>
+    <script src="js/site-shell.js" defer></script>
+    <script src="js/contact-form-i18n.js" defer></script>
+    <script src="js/contact-form.js?v=5" defer></script>
+    <script src="js/main.js" defer></script>
     <script>
       document.addEventListener("DOMContentLoaded", function () {
+        if (window.MoldVN.mergePageCopy) window.MoldVN.mergePageCopy();
         window.MoldVN.mountShell({ active: "contact", base: "" });
+        if (window.MoldVN.syncContactForm) window.MoldVN.syncContactForm();
       });
     </script>
   </body>
