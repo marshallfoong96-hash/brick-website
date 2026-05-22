@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Runner types and gate styles — BRICK</title>
+    <meta name="description" content="Cold runners and gate styles for TPU footwear injection — edge, tunnel, and fan gates explained in plain language." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main id="main" class="blog-article">
+      <div class="container">
+        <p class="blog-article__back">
+          <a href="../blog.html" data-i18n="blogBack"></a>
+        </p>
+        <header class="list-row blog-article__head">
+          <div>
+            <p class="tag" data-i18n="blogPost1Tag"></p>
+            <h1 data-i18n="blogPost1Title"></h1>
+            <p class="blog-article__lead" data-i18n="blogPost1Text"></p>
+          </div>
+          <div class="list-row__aside">
+            <span class="tag" data-i18n="blogRead1"></span>
+          </div>
+        </header>
+        <div class="prose blog-article__body" data-i18n-html="blogPost1Body"></div>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/page-i18n.js"></script>
+    <script src="../js/blog-i18n.js"></script>
+    <script src="../js/i18n-bullets.js"></script>
+    <script src="../js/i18n-ja-ko.js"></script>
+    <script src="../js/site-shell.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        window.MoldVN.mountShell({ active: "blog", base: "../" });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy notice &mdash; BRICK</title>
+    <meta name="description" content="Privacy notice for BRICK website visitors and contact inquiries." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main id="main">
+      <header class="page-hero page-hero--legal">
+        <div class="container">
+          <h1 data-i18n="footerPrivacy"></h1>
+          <p class="lede" data-i18n="privacyLede"></p>
+        </div>
+      </header>
+      <section class="section">
+        <div class="container legal-doc">
+          <p class="legal-doc__updated" data-i18n="legalUpdated"></p>
+          <article class="legal-section">
+            <h2 data-i18n="privacyH1"></h2>
+            <p data-i18n-html="privacyP1"></p>
+          </article>
+          <article class="legal-section">
+            <h2 data-i18n="privacyH2"></h2>
+            <p data-i18n="privacyP2"></p>
+          </article>
+          <article class="legal-section">
+            <h2 data-i18n="privacyH3"></h2>
+            <p data-i18n="privacyP3"></p>
+          </article>
+          <article class="legal-section">
+            <h2 data-i18n="privacyH4"></h2>
+            <p data-i18n="privacyP4"></p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="js/i18n.js"></script>
+    <script src="js/page-i18n.js"></script>
+    <script src="js/i18n-bullets.js"></script>
+    <script src="js/i18n-ja-ko.js"></script>
+    <script src="js/site-shell.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        window.MoldVN.mountShell({ active: "privacy", base: "" });
+      });
+    </script>
+  </body>
+</html>

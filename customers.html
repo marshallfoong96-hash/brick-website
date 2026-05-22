@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Our customers — BRICK Co., Ltd.</title>
+    <meta
+      name="description"
+      content="Global footwear and sports brands that partner with BRICK Co., Ltd. Vietnam for molded components and manufacturing."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main id="main">
+      <header class="page-hero">
+        <div class="container">
+          <h1 data-i18n="customersTitle"></h1>
+          <p class="lede" data-i18n="customersLede"></p>
+        </div>
+      </header>
+      <section class="section">
+        <div class="container">
+          <ul class="customers-grid" id="customers-grid" data-i18n-aria="customersGridLabel"></ul>
+          <p style="margin-top: 2rem">
+            <a class="btn btn--primary" href="contact.html" data-i18n="ctaPrimary"></a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="js/i18n.js"></script>
+    <script src="js/page-i18n.js"></script>
+    <script src="js/i18n-bullets.js"></script>
+    <script src="js/i18n-ja-ko.js"></script>
+    <script src="js/customers.js"></script>
+    <script src="js/site-shell.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        window.MoldVN.mountShell({ active: "customers", base: "" });
+        if (window.MoldVN.renderCustomers) window.MoldVN.renderCustomers("");
+      });
+    </script>
+  </body>
+</html>

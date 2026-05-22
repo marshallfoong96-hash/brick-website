@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Injection — BRICK</title>
+    <meta name="description" content="Injection molding production for footwear plastics at BRICK." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main id="main">
+      <header class="page-hero">
+        <div class="container">
+          <h1 data-i18n="navInjection"></h1>
+          <p class="lede" data-i18n="injLede"></p>
+        </div>
+      </header>
+
+      <section class="section section--tight">
+        <div class="container">
+          <h2 class="section__title" data-i18n="injGalleryTitle"></h2>
+          <div class="gallery-carousel service-feature" data-gallery-carousel data-interval="5000" aria-label="Injection gallery">
+            <figure class="gallery-carousel__slide is-active">
+              <img src="../images/injection-floor.png" alt="" width="1200" height="675" loading="eager" decoding="async" />
+            </figure>
+            <figure class="gallery-carousel__slide">
+              <img src="../images/injection2.png" alt="" width="1200" height="675" loading="lazy" decoding="async" />
+            </figure>
+            <figure class="gallery-carousel__slide">
+              <img src="../images/injection3.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async" />
+            </figure>
+            <figure class="gallery-carousel__slide">
+              <img src="../images/injection4.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async" />
+            </figure>
+            <button type="button" class="gallery-carousel__btn gallery-carousel__btn--prev" aria-label="Previous slide">&#8249;</button>
+            <button type="button" class="gallery-carousel__btn gallery-carousel__btn--next" aria-label="Next slide">&#8250;</button>
+            <div class="gallery-carousel__dots" role="tablist" aria-label="Injection slides">
+              <button type="button" class="gallery-carousel__dot is-active" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+              <button type="button" class="gallery-carousel__dot" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+              <button type="button" class="gallery-carousel__dot" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+              <button type="button" class="gallery-carousel__dot" role="tab" aria-selected="false" aria-label="Slide 4"></button>
+            </div>
+          </div>
+          <div class="service-gallery" aria-label="Injection photos">
+            <figure class="service-gallery__item">
+              <img src="../images/injection-floor.png" alt="" width="400" height="250" loading="lazy" decoding="async" />
+            </figure>
+            <figure class="service-gallery__item">
+              <img src="../images/injection2.png" alt="" width="400" height="250" loading="lazy" decoding="async" />
+            </figure>
+            <figure class="service-gallery__item">
+              <img src="../images/injection3.jpg" alt="" width="400" height="250" loading="lazy" decoding="async" />
+            </figure>
+            <figure class="service-gallery__item">
+              <img src="../images/injection4.jpg" alt="" width="400" height="250" loading="lazy" decoding="async" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="fleet-banner" data-i18n-html="injMachinesBanner"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container prose">
+          <h2 data-i18n="injMachinesTitle"></h2>
+          <ul class="checklist" data-i18n-html="injMachinesText"></ul>
+          <p><a class="btn btn--primary" href="../contact.html" data-i18n="ctaPrimary"></a></p>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/page-i18n.js"></script>
+    <script src="../js/i18n-bullets.js"></script>
+    <script src="../js/i18n-ja-ko.js"></script>
+    <script src="../js/site-shell.js"></script>
+    <script src="../js/gallery-carousel.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        window.MoldVN.mountShell({ active: "injection", base: "../" });
+      });
+    </script>
+  </body>
+</html>

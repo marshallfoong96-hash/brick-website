@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — BRICK</title>
+    <meta name="description" content="Contact BRICK for mold design, tooling, and injection programs." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main id="main">
+      <header class="page-hero">
+        <div class="container">
+          <h1 data-i18n="navContact"></h1>
+          <p class="lede" data-i18n="contactLede"></p>
+        </div>
+      </header>
+      <section class="section">
+        <div class="container split">
+          <div>
+            <div class="prose">
+              <p><strong data-i18n="brand"></strong></p>
+              <p data-i18n-html="contactAddrHtml"></p>
+              <p data-i18n-html="contactLocationHtml"></p>
+              <p>Email: <a href="mailto:brick@bricktpu.com.vn">brick@bricktpu.com.vn</a></p>
+              <p style="margin-top: 1rem">
+                <a
+                  class="btn btn--ghost"
+                  href="https://www.google.com/maps/place/BRICK+CO.,LTD/@11.1323654,106.6212062,17z/data=!3m1!4b1!4m6!3m5!1s0x3174cd2527b3d4db:0x71366e9b860b756a!8m2!3d11.1323654!4d106.6237811!16s%2Fg%2F11lgjknt9j"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="contactOpenMaps"
+                ></a>
+              </p>
+            </div>
+            <p class="inline-note" data-i18n="contactDemoNote"></p>
+          </div>
+          <form class="form" action="#" method="post" onsubmit="event.preventDefault();">
+            <label>
+              <span data-i18n="formName"></span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              <span data-i18n="formCompany"></span>
+              <input type="text" name="company" autocomplete="organization" />
+            </label>
+            <label>
+              <span data-i18n="formEmail"></span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>
+              <span data-i18n="formInterest"></span>
+              <select name="topic" id="contact-topic"></select>
+            </label>
+            <label>
+              <span data-i18n="formMessage"></span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn btn--primary" type="submit" id="contact-submit" data-i18n="formSubmit"></button>
+          </form>
+        </div>
+      </section>
+      <section class="section section--tight">
+        <div class="container">
+          <div class="section__head">
+            <h2 data-i18n="contactMapTitle"></h2>
+          </div>
+          <div class="contact-map-wrap">
+            <iframe
+              class="contact-map"
+              title="BRICK Co., Ltd. on Google Maps"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=11.1323654%2C106.6237811&amp;z=17&amp;output=embed"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="js/i18n.js"></script>
+    <script src="js/page-i18n.js"></script>
+    <script src="js/i18n-bullets.js"></script>
+    <script src="js/i18n-ja-ko.js"></script>
+    <script src="js/site-shell.js"></script>
+    <script src="js/contact-form-i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        window.MoldVN.mountShell({ active: "contact", base: "" });
+      });
+    </script>
+  </body>
+</html>
