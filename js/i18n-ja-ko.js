@@ -316,7 +316,11 @@
     formMessage: "メッセージ",
     formSubmit: "送信",
     formSending: "送信中…",
-    formSuccess: "ありがとうございます。メッセージを送信しました。折り返しご連絡いたします。",
+    formSuccess: "送信が完了しました。ありがとうございます。",
+    contactThankTitle: "送信が完了しました。ありがとうございます。",
+    contactThankRedirect: "トップページへ",
+    contactThankRedirectSuffix: "秒後に移動します…",
+    contactThankHomeNow: "今すぐトップへ",
     formError:
       "送信に失敗しました。再度お試しいただくか、marshallfoong@bricktpu.com.vn へ直接メールしてください。",
     formNeedServer:
@@ -417,7 +421,11 @@
     formMessage: "메시지",
     formSubmit: "보내기",
     formSending: "전송 중…",
-    formSuccess: "감사합니다. 메시지가 전송되었습니다. 곧 연락드리겠습니다.",
+    formSuccess: "제출이 완료되었습니다. 감사합니다.",
+    contactThankTitle: "제출이 완료되었습니다. 감사합니다.",
+    contactThankRedirect: "홈페이지로",
+    contactThankRedirectSuffix: "초 후 이동합니다…",
+    contactThankHomeNow: "지금 홈으로",
     formError:
       "전송에 실패했습니다. 다시 시도하거나 marshallfoong@bricktpu.com.vn 으로 직접 이메일을 보내 주세요.",
     formNeedServer:

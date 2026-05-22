@@ -1547,6 +1547,29 @@ html[dir="rtl"] .topbar__inner {
   color: var(--text);
 }
 
+.thank-you__inner {
+  max-width: 36rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.thank-you__message {
+  margin: 0 0 1.25rem;
+  font-size: var(--step-1);
+  font-family: var(--display);
+}
+
+.thank-you__redirect {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+  font-size: var(--step-0);
+}
+
+.thank-you__redirect strong {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 .contact-map-wrap {
   border-radius: var(--radius);
   overflow: hidden;

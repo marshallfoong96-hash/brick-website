@@ -22,12 +22,14 @@
     return "BRICK Contact — " + topic + " — " + name;
   }
 
+  function thankYouUrl() {
+    var path = window.location.pathname.replace(/[^/]*$/, "");
+    return window.location.origin + path + "thank-you.html";
+  }
+
   function prepareForm(form) {
     var next = document.getElementById("contact-next");
-    if (next) {
-      var base = window.location.href.split("?")[0].split("#")[0];
-      next.value = base + "?sent=1";
-    }
+    if (next) next.value = thankYouUrl();
 
     var fd = new FormData(form);
     var subject = document.getElementById("contact-subject");
@@ -39,16 +41,6 @@
     }
     var reply = document.getElementById("contact-replyto");
     if (reply) reply.value = String(fd.get("email") || "").trim();
-  }
-
-  function showSentFromQuery() {
-    try {
-      if (new URLSearchParams(window.location.search).get("sent") === "1") {
-        setStatus("success", "formSuccess");
-      }
-    } catch (e) {
-      /* ignore */
-    }
   }
 
   function wireForm() {
@@ -67,16 +59,11 @@
       }
     });
 
-    showSentFromQuery();
   }
 
   document.addEventListener("DOMContentLoaded", wireForm);
 
   document.addEventListener("moldvn:lang", function () {
-    var el = document.getElementById("contact-form-status");
-    if (el && !el.hidden && el.classList.contains("form-status--success")) {
-      el.textContent = t("formSuccess");
-    }
     var btn = document.getElementById("contact-submit");
     if (btn && !btn.disabled) btn.textContent = t("formSubmit");
   });

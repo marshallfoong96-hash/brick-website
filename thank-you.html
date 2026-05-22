@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thank you — BRICK</title>
+    <meta name="robots" content="noindex" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main id="main">
+      <section class="section thank-you">
+        <div class="container thank-you__inner">
+          <p class="form-status form-status--success thank-you__message" data-i18n="contactThankTitle"></p>
+          <p class="thank-you__redirect">
+            <span data-i18n="contactThankRedirect"></span>
+            <strong id="thank-countdown">5</strong>
+            <span data-i18n="contactThankRedirectSuffix"></span>
+          </p>
+          <a class="btn btn--primary" href="index.html" data-i18n="contactThankHomeNow"></a>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="js/i18n.js"></script>
+    <script src="js/page-i18n.js"></script>
+    <script src="js/i18n-bullets.js"></script>
+    <script src="js/i18n-ja-ko.js"></script>
+    <script src="js/site-shell.js"></script>
+    <script src="js/thank-you.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        window.MoldVN.mountShell({ active: "contact", base: "" });
+      });
+    </script>
+  </body>
+</html>

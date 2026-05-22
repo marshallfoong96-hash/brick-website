@@ -72,7 +72,11 @@
       formMessage: "Message",
       formSubmit: "Send message",
       formSending: "Sending…",
-      formSuccess: "Thank you — your message was sent. We will get back to you soon.",
+      formSuccess: "Submit completed. Thank you.",
+      contactThankTitle: "Submit completed. Thank you.",
+      contactThankRedirect: "Returning to the homepage in",
+      contactThankRedirectSuffix: "seconds…",
+      contactThankHomeNow: "Go to homepage now",
       formError:
         "Something went wrong. Please try again or email marshallfoong@bricktpu.com.vn directly.",
       formNeedServer:
@@ -210,7 +214,11 @@
       formMessage: "Tin nhắn",
       formSubmit: "Gửi tin",
       formSending: "Đang gửi…",
-      formSuccess: "Cảm ơn — tin nhắn đã được gửi. Chúng tôi sẽ liên hệ sớm.",
+      formSuccess: "Gửi thành công. Cảm ơn bạn.",
+      contactThankTitle: "Gửi thành công. Cảm ơn bạn.",
+      contactThankRedirect: "Quay về trang chủ sau",
+      contactThankRedirectSuffix: "giây…",
+      contactThankHomeNow: "Về trang chủ ngay",
       formError:
         "Gửi không thành công. Vui lòng thử lại hoặc gửi email trực tiếp tới marshallfoong@bricktpu.com.vn.",
       formNeedServer:
@@ -368,7 +376,11 @@
     formMessage: "留言",
     formSubmit: "发送",
     formSending: "发送中…",
-    formSuccess: "感谢提交，您的留言已发送，我们会尽快与您联系。",
+    formSuccess: "提交完成，谢谢。",
+    contactThankTitle: "提交完成，谢谢。",
+    contactThankRedirect: "将在",
+    contactThankRedirectSuffix: "秒后返回首页…",
+    contactThankHomeNow: "立即返回首页",
     formError: "发送失败，请重试或直接发邮件至 marshallfoong@bricktpu.com.vn。",
     formNeedServer: "请通过正式网站（https://bricktpu.com.vn）打开此页，不要直接双击本地 HTML 文件。",
     topicMold: "模具设计与制造",
@@ -470,7 +482,11 @@
     contactFormNote:
       "您的諮詢將直接寄至我們的業務團隊，我們通常會在 1–2 個工作天內回覆。",
     formSending: "傳送中…",
-    formSuccess: "感謝提交，您的留言已送出，我們會盡快與您聯繫。",
+    formSuccess: "提交完成，謝謝。",
+    contactThankTitle: "提交完成，謝謝。",
+    contactThankRedirect: "將在",
+    contactThankRedirectSuffix: "秒後返回首頁…",
+    contactThankHomeNow: "立即返回首頁",
     formError: "傳送失敗，請重試或直接寄信至 marshallfoong@bricktpu.com.vn。",
     formNeedServer: "請透過正式網站（https://bricktpu.com.vn）開啟此頁，不要直接開啟本機 HTML 檔案。",
     navSurfacePreview:
