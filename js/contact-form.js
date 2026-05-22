@@ -1,5 +1,6 @@
 (function () {
   var RECIPIENT = "marshallfoong@bricktpu.com.vn";
+  var CC = "brick@bricktpu.com.vn";
   var FORM_ACTION = "https://formsubmit.co/" + encodeURIComponent(RECIPIENT);
 
   function t(key) {
@@ -30,6 +31,9 @@
   function prepareForm(form) {
     var next = document.getElementById("contact-next");
     if (next) next.value = thankYouUrl();
+
+    var cc = form.querySelector('input[name="_cc"]');
+    if (cc) cc.value = CC;
 
     var fd = new FormData(form);
     var subject = document.getElementById("contact-subject");

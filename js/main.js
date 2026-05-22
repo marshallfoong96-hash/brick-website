@@ -50,8 +50,12 @@
       });
     }
 
-    document.querySelectorAll("#site-nav .nav__link").forEach(function (a) {
+    document.querySelectorAll("#site-nav a").forEach(function (a) {
       a.addEventListener("click", closeNav);
+    });
+
+    window.addEventListener("resize", function () {
+      if (window.matchMedia("(min-width: 960px)").matches) closeNav();
     });
 
     document.addEventListener("keydown", function (e) {

@@ -50,6 +50,8 @@
       '<button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="navMenu">' +
       '<span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>' +
       "</button>" +
+      "</div>" +
+      "</header>" +
       '<div class="nav-backdrop" id="nav-backdrop" hidden></div>' +
       '<nav class="nav" id="site-nav" aria-label="Primary">' +
       "<ul class=\"nav__list\">" +
@@ -123,9 +125,7 @@
       base +
       'blog.html"><span data-i18n="navBlog"></span></a></li>' +
       "</ul>" +
-      "</nav>" +
-      "</div>" +
-      "</header>";
+      "</nav>";
 
     footerEl.innerHTML =
       '<footer class="footer">' +
