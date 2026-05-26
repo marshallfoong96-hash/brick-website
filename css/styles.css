@@ -227,18 +227,20 @@ a:hover {
 }
 
 .logo__mark-wrap {
-  display: block;
-  overflow: hidden;
-  width: 52px;
-  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 44px;
   flex: 0 0 auto;
 }
 
 .logo__mark {
   display: block;
-  height: 48px;
-  width: auto;
-  max-width: none;
+  width: 44px;
+  height: auto;
+  max-height: 40px;
+  object-fit: contain;
   pointer-events: none;
 }
 
@@ -2379,12 +2381,13 @@ html[dir="rtl"] .topbar__inner {
   }
 
   .logo__mark-wrap {
-    width: 46px;
-    height: 42px;
+    width: 44px;
+    height: 40px;
   }
 
   .logo__mark {
-    height: 42px;
+    width: 40px;
+    max-height: 36px;
   }
 
   .logo__word {

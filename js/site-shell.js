@@ -43,7 +43,7 @@
       '<span class="logo__mark-wrap">' +
       '<img class="logo__mark" src="' +
       base +
-      'images/brick-logo.png" alt="" width="140" height="72" decoding="async" />' +
+      'images/brick-logo-mark.png" alt="" width="76" height="66" decoding="async" />' +
       "</span>" +
       '<span class="logo__word" data-i18n="brandShort"></span>' +
       "</a>" +
