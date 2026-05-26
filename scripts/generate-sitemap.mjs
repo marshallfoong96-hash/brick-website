@@ -10,11 +10,13 @@ const config = require(join(root, "next-sitemap.config.js"));
 
 const siteUrl = config.siteUrl.replace(/\/$/, "");
 const exclude = new Set(["thank-you.html"]);
+const skipDirs = new Set(["node_modules", ".git", "assets", ".vercel", "scripts"]);
 
 function walkHtml(dir, files = []) {
   for (const name of readdirSync(dir)) {
     const full = join(dir, name);
     if (statSync(full).isDirectory()) {
+      if (skipDirs.has(name)) continue;
       walkHtml(full, files);
       continue;
     }

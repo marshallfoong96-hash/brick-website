@@ -2,11 +2,6 @@
   "name": "brick-website",
   "private": true,
   "scripts": {
-    "sitemap": "node scripts/generate-sitemap.mjs",
-    "build": "npm run sitemap",
-    "postbuild": "npm run sitemap"
-  },
-  "devDependencies": {
-    "next-sitemap": "^4.2.3"
+    "sitemap": "node scripts/generate-sitemap.mjs"
   }
 }

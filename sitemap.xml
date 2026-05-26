@@ -67,36 +67,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.bricktpu.com/node_modules/next/dist/bundle-analyzer/_not-found.html</loc>
-    <lastmod>2026-05-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.bricktpu.com/node_modules/next/dist/bundle-analyzer/404.html</loc>
-    <lastmod>2026-05-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.bricktpu.com/node_modules/next/dist/bundle-analyzer/index.html</loc>
-    <lastmod>2026-05-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.bricktpu.com/node_modules/tslib/tslib.es6.html</loc>
-    <lastmod>2026-05-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.bricktpu.com/node_modules/tslib/tslib.html</loc>
-    <lastmod>2026-05-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.bricktpu.com/privacy.html</loc>
     <lastmod>2026-05-22</lastmod>
     <changefreq>monthly</changefreq>
